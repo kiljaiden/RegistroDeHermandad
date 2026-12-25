@@ -1,0 +1,29 @@
+## Interface: 30300
+## Title: |cffe0b252Registro|r de Hermandad
+## Notes: Gestión de hermandad con Guild Points (GP): bandas, subastas, eventos, tienda, miembros, GearScore, reclutamiento. /rh
+## Author: Don Arequipa - Comunidad Wargames
+## Version: 2.0.2
+## IconTexture: Interface\AddOns\Registro_de_Hermandad\Media\Logo
+## SavedVariables: RegistroHermandadDatos
+## OptionalDeps: Registro_de_Hermandad_Lite, GearScore2, GearScore, GearScoreLite
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## X-Copyright: Copyright (c) 2026 Don Arequipa - Líder de la Comunidad Wargames
+
+Puente.lua
+Nucleo.lua
+Miembros.lua
+Red.lua
+GP.lua
+Banda.lua
+Comunidad.lua
+GearScore.lua
+Tema.lua
+Letra.lua
+Ventana.lua
+Paginas\Inicio.lua
+Paginas\Miembros.lua
+Paginas\GP.lua
+Paginas\Banda.lua
+Paginas\Eventos.lua
+Paginas\Tienda.lua
+Paginas\Comunidad.lua

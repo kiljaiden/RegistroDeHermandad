@@ -1,0 +1,21 @@
+## Interface: 30300
+## Title: |cffe0b252Registro|r de Hermandad |cff33bfffLite|r
+## Notes: Tu GP, la clasificación, los eventos, la banda y las pujas en una ventana pequeña. Se sincroniza con quien lleve cualquiera de los dos. /rh
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 1.0.0
+## IconTexture: Interface\AddOns\Registro_de_Hermandad_Lite\Media\Logo
+## SavedVariables: RegistroHermandadLiteDatos, RegistroHermandadLiteDatosPuente
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+
+Inicio.lua
+Nucleo.lua
+Miembros.lua
+Red.lua
+GP.lua
+Banda.lua
+Comunidad.lua
+GearScore.lua
+RegistroPaleta.lua
+UI\Interfaz.lua
+Letra.lua
+Registro.lua

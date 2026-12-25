@@ -1,0 +1,3 @@
+if RegistroHermandadLite.reposo then return end local _, ns = ...
+ns.PALETA = { bg = { 0.059, 0.067, 0.082 }, rail = { 0.040, 0.046, 0.057 }, card = { 0.086, 0.098, 0.125 }, cardHi = { 0.137, 0.157, 0.196 }, line = { 0.165, 0.184, 0.224 }, lineHi = { 0.33, 0.36, 0.42 },
+  accent = { 0.75, 0.56, 0.20 }, gold = { 0.95, 0.83, 0.53 } }
