@@ -6,7 +6,7 @@ local R, UI = RegistroHermandad, ns.UI
 local C, M, GP, E, B = UI.C, R.Miembros, R.GPm, R.Eventos, R.Banda
 local MEDIA = "Interface\\AddOns\\Registro_de_Hermandad_Lite\\Media\\"
 local V = UI.Window({ name = "RegistroHermandadVentana", title = "Registro", sub = "de Hermandad Lite", logo = MEDIA .. "Logo", w = 720, h = 500, rail = 150,
-  saved = function() R.C.lite = R.C.lite or {}; return R.C.lite end, credit = "Lite 1.0.0\nCreado por Don Arequipa\nLíder de la Comunidad Wargames", print = function(t) R.Print(t) end })
+  saved = function() R.C.lite = R.C.lite or {}; return R.C.lite end, credit = "Lite 1.0.1\nCreado por Don Arequipa\nLíder de la Comunidad Wargames", print = function(t) R.Print(t) end })
 -- sin hermandad las páginas se quedan vacías con un aviso
 local function page(s)
   local build, show = s.build, s.show

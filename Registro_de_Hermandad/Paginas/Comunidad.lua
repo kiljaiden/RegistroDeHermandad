@@ -6,6 +6,10 @@ local M = R.Miembros
 
 -- (2.0.1) fuente y tamaño de letra de la ventana (Letra.lua, botón «Aa» junto al tamaño de la ventana)
 local LT = select(2, ...).Letra
+LT.escalaPropia = { leer = function() return R.C and R.C.escala or 1 end, poner = function(v)
+	if not R.C then return end
+	R.C.escala = v; if R.Ventana and R.Ventana.f then R.Ventana.f:SetScale(v) end
+end }
 LT:Init(function()
 	if not R.C then return nil end
 	R.C.letra = R.C.letra or {}

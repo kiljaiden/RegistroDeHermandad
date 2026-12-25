@@ -6,10 +6,10 @@
 
 Todo lo que necesita una hermandad para organizarse, con su propia moneda: los Guild Points (GP).
 
-![versión](https://img.shields.io/badge/versión-2.0.2-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
+![versión](https://img.shields.io/badge/versión-2.0.3-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> **[Descargar la versión 2.0.2](https://github.com/kiljaiden/RegistroDeHermandad/releases/latest)**
+> **[Descargar la versión 2.0.3](https://github.com/kiljaiden/RegistroDeHermandad/releases/latest)**
 
 <p align="center">
   <img src="captura.png" alt="Registro de Hermandad en el juego" width="900">
@@ -68,7 +68,7 @@ Todo lo que necesita una hermandad para organizarse, con su propia moneda: los G
 
 ## Versión Lite
 
-También habrá una versión Lite (1.0.0), más sencilla y ligera, en la carpeta `Registro_de_Hermandad_Lite`.
+También habrá una versión Lite (1.0.1), más sencilla y ligera, en la carpeta `Registro_de_Hermandad_Lite`.
 
 ## Familia Hermandades
 

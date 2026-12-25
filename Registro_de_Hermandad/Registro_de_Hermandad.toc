@@ -2,7 +2,7 @@
 ## Title: |cffe0b252Registro|r de Hermandad
 ## Notes: Gestión de hermandad con Guild Points (GP): bandas, subastas, eventos, tienda, miembros, GearScore, reclutamiento. /rh
 ## Author: Don Arequipa - Comunidad Wargames
-## Version: 2.0.2
+## Version: 2.0.3
 ## IconTexture: Interface\AddOns\Registro_de_Hermandad\Media\Logo
 ## SavedVariables: RegistroHermandadDatos
 ## OptionalDeps: Registro_de_Hermandad_Lite, GearScore2, GearScore, GearScoreLite
