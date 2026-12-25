@@ -11,6 +11,10 @@ Todo lo que necesita una hermandad para organizarse, con su propia moneda: los G
 > [!NOTE]
 > **[Descargar la versión 2.0.2](https://github.com/kiljaiden/RegistroDeHermandad/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Registro de Hermandad en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Guild Points
